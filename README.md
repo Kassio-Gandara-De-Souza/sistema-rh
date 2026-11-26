@@ -2,21 +2,21 @@
 
 Sistema desktop em Java para a gestão de recursos humanos, dividido em módulos: administração, candidatura, recrutamento, financeiro e segurança.
 
-> **Trabalho em grupo** de disciplina na UnB (2025).
-> Este repositório resume o projeto e a **minha parte**; o código completo não é publicado.
+> Trabalho em grupo de disciplina na UnB (2025).
+> Aqui está um resumo do projeto e do que eu fiz. O código completo não está público.
 
 ## O que o sistema faz
 
 - Cadastro e gestão de funcionários e vagas.
-- Fluxo de **recrutamento**: abertura de vaga, candidatura, entrevista e contratação.
-- Integração da contratação com o módulo **financeiro**.
+- Fluxo de recrutamento: abertura de vaga, candidatura, entrevista e contratação.
+- Integração da contratação com o módulo financeiro.
 - Controle de acesso por perfil.
 - Relatórios em CSV e PDF.
 
 ## O que eu fiz
 
-- Montei a **demonstração executável do fluxo de recrutamento**: abertura de vaga, entrevista, contratação e envio do novo funcionário ao módulo financeiro.
-- Criei o **script de build sem internet**, que compila e roda o projeto só com a JDK.
+- Montei a demonstração executável do fluxo de recrutamento: abertura de vaga, entrevista, contratação e envio do novo funcionário ao módulo financeiro.
+- Criei o script de build sem internet, que compila e roda o projeto só com a JDK.
 - Escrevi a documentação de execução.
 
 ## Tecnologias
